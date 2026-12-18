@@ -9,7 +9,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/nikhilkumarmishra-/) &nbsp;·&nbsp;
 [Email](mailto:nikhilkumarmishra766@gmail.com) &nbsp;·&nbsp;
-[AnalystWorld](https://analystworld.in)
 
 </div>
 
