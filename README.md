@@ -1,42 +1,116 @@
-[![MasterHead](https://camo.githubusercontent.com/425df507b6c04c301faef719046e92b859c274f9ed80ab45f78838459fcbfa63/68747470733a2f2f74342e667463646e2e6e65742f6a70672f30322f37382f33372f34372f3336305f465f3237383337343733385f7970526e3075744f566e656275686d7053724469776b7a46736471456d3061612e6a7067)](https://www.linkedin.com/in/nikhil-kumar-mishra/)
-<h1 align="center">Namaste 👋, I'm Nikhil Kumar Mishra</h1>
-<h3 align="center">A passionate Software developer from India</h3>
+<div align="center">
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+# Nikhil Kumar Mishra
+
+### AI Business Analyst
+
+**I solve business problems with data, insights and implement practical AI solutions.**
 
 
-- 🔭 I’m currently working on **100 Days Programming Challenge**
+[LinkedIn](https://www.linkedin.com/in/nikhilkumarmishra-/) &nbsp;·&nbsp;
+[Email](mailto:nikhilkumarmishra766@gmail.com) &nbsp;·&nbsp;
+[AnalystWorld](https://analystworld.in)
 
-- 🌱 I’m currently learning **Artificial intelligence**
+</div>
 
-- 👯 I’m looking to collaborate on **Software Developement**
+---
 
-- 👨‍💻 All of my projects are available at [ GitHub ](nikhilkumarmishra.github.io)
+## What I bring
 
-- 📝 I regularly write articles on [My LinkedIn](https://www.linkedin.com/in/nikhil-kumar-mishra/)
+I work across the analytics lifecycle from understanding a business problem and querying raw data to building reporting systems, automating workflows, and making insights accessible to decision-makers.
 
-- 💬 Ask me about **Android, Website Development, DSA, Problem solving**
+My focus is not just producing dashboards. It is helping teams make better decisions, spend less time on manual work, and build more dependable ways to use data.
 
-- 📫 How to reach me **nikhilkumarmishra766@gmail.com**
+## Work that made a difference
 
-- 📄 Know about my experiences [ My Resume](https://drive.google.com/file/d/1QDeSpEt040ZcKNRlxYeh-dFCX8sFs3VR/view?usp=sharing)
-<br>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/greatnikhil_kr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="greatnikhil_kr" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/nikhil-kumar-mishra/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nikhil-kumar-mishra/" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/nikhil-kumar-mishra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="nikhil-kumar-mishra" height="30" width="40" /></a>
-<a href="https://instagram.com/greatnikhilmishra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="greatnikhilmishra" height="30" width="40" /></a>
-<a href="https://medium.com/@nikhilkumarmishra766" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@nikhilkumarmishra766" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/nikhilmishra6281" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="nikhilmishra6281" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/nikhilkumarmish2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="nikhilkumarmish2" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/nikhilkumarmishra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="nikhilkumarmishra" height="30" width="40" /></a>
-<a href="[https://auth.geeksforgeeks.org/user/https://www.geeksforgeeks.org/user/letscrackit/](https://www.geeksforgeeks.org/user/nikhilmishrathegreat/)" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/user/letscrackit/" height="30" width="40" /></a>
-</p>
-<br>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a>
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <h2>30+ hrs</h2>
+      <sub>weekly manual tracking eliminated</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>35%</h2>
+      <sub>fewer onboarding mismatches</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>20%+</h2>
+      <sub>conversion improvement contribution</sub>
+    </td>
+    <td width="25%" align="center">
+      <h2>10k+</h2>
+      <sub>SQL questions solved on my platform</sub>
+    </td>
+  </tr>
+</table>
 
-<br>
+*These are outcomes from the projects and roles described below; attribution is stated in context.*
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nikhilkumarmishra&" alt="nikhilkumarmishra" /></p>
+## Experience
+
+### AccioJob — Business Analyst
+*August 2025 – Present · Noida, India*
+
+**Making business performance visible and operations more reliable.**
+
+- **One view of sales:** Brought offline sales from four city centres and online sales channels into executive Metabase dashboards, giving leadership a consolidated view instead of fragmented spreadsheets.
+- **Less manual reporting:** Replaced recurring spreadsheet-based tracking with automated reporting workflows, eliminating **30+ hours of manual effort per week**.
+- **Cleaner onboarding operations:** Connected Google Sheets and AWS in a centralized daily enrolment workflow, reducing onboarding mismatches by **42%**.
+- **Analytics through conversation:** Built an internal AI Agent, LLM + RAG-powered analytics assistant connected to company data, helping stakeholders ask business questions in plain English rather than depend on SQL for every query.
+
+### Coding Ninjas (Info Edge Group) — Data Analyst, Growth
+*July 2024 – July 2025 · Gurugram, India*
+
+**Using product and growth data to improve conversion.**
+
+- Analysed the acquisition and conversion funnel to identify drop-offs, process gaps, and opportunities for experimentation.
+- Used A/B testing and funnel insights to contribute to a **20%+ improvement in conversion rates**.
+- Built performance reporting around leads, revenue, campaign ROI, and sales productivity so teams could track outcomes and act on trends.
+- Partnered with product, marketing, and sales teams on cohort and retention analysis to inform acquisition and engagement decisions.
+
+## Things I've built
+
+### [AnalystWorld.in](https://analystworld.in)
+**A SQL learning product built around practice, not passive content.**
+
+- Created a topic-wise SQL practice platform for aspiring data analysts, with **111 original questions**.
+- Reached **400+ monthly active users** and **10,000+ questions solved** through organic growth.
+- Built the product using Python, SQLite, Supabase, Vercel, and REST APIs; used GenAI and AI agents to support content workflows.
+
+### Blinkit Sales Analysis
+**Turning a large raw dataset into a usable analytical model and dashboard.**
+
+- Profiled and prepared **3.8M+ records across 37 columns** using Python and Pandas.
+- Cleaned and modelled the data into an analysis-ready structure, then loaded it into MySQL for exploration.
+- Developed a Power BI dashboard with DAX measures to examine revenue trends, product performance, and customer behaviour.
+
+## My technical range
+
+I enjoy working across disciplines rather than staying limited to one tool or layer.
+
+| Focus | Technologies & concepts |
+|---|---|
+| Analytics & decision support | SQL, advanced Excel, Power BI, Metabase, Tableau, product and growth analytics |
+| Programming & data science | Python, Pandas, NumPy, statistics, hypothesis testing, forecasting, scikit-learn |
+| Data engineering foundations | ETL workflows, data modelling, data quality, APIs, MySQL, SQLite |
+| Cloud & data platforms | AWS, Snowflake, BigQuery, Supabase; developing familiarity with Azure and Databricks |
+| AI & machine learning | ML fundamentals, LLM applications, RAG, LangChain, AI agents, workflow automation |
+
+## How I approach problems
+
+- **Start with the business question.** Understand the decision someone needs to make before choosing a metric or tool.
+- **Trust the data.** Check definitions, quality, joins, and assumptions before presenting a result.
+- **Build for adoption.** Make dashboards, workflows, and analytical outputs useful to the people who rely on them.
+- **Use AI with purpose.** Apply it where it improves access to information, reduces repetitive work, or makes a process more effective.
+
+---
+
+<div align="center">
+
+**Interested in business problems, modern data platforms, and practical AI.**
+
+If you're building something at the intersection of analytics and AI, let's connect.
+
+[LinkedIn](https://www.linkedin.com/in/nikhilkumarmishra-/) · [AnalystWorld.in](https://analystworld.in)
+
+</div>
